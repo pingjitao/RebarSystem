@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <ProjectGuid>{FFB58BE4-86E5-465D-8723-D8482484DAE3}</ProjectGuid>
+    <Keyword>MFCDLLProj</Keyword>
+    <RootNamespace>RebarSystem</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="BIMBaseSDK.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\交通BIM基座系统\PLATFORM</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(BIMBaseSDKPath)\交通BIM基座系统\TBDP\Rebar\</OutDir>
+    <IncludePath>$(IncludePath);$(ProjectDir)\</IncludePath>
+    <TargetName>TbdpRebarTool</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <ModuleDefinitionFile>.\RebarSystem.def</ModuleDefinitionFile>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_WINDOWS;_DEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <ModuleDefinitionFile>.\RebarSystem.def</ModuleDefinitionFile>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\Share;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\P3DCore;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\Share\BcgFrame;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\BPProjectTree;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\ParametricDesign;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\ParametricDesign\ParametricDesignTool;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\ParametricDesign\ParametricSketchModel;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\TBDP\Core\TbdpFoundation;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\TBDP\Core\TbdpAlgorithm;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Include\TBDP\Core\TbdpGeoAlignment;D:\DEVELOP\RebarSystem\rapidjson\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>.\RebarSystem.def</ModuleDefinitionFile>
+      <AdditionalLibraryDirectories>D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Lib\Release;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Lib\Release\Share;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Lib\Release\Share\BcgFrame;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Lib\Release\P3DCore;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Lib\Release\ParametricDesign;D:\DEVELOP\交通BIM基座系统 V3.0.1.20250808\Lib\Release\TBDP;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_WINDOWS;NDEBUG;_AFXEXT;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(BIMBaseSDKPath)\Include;$(BIMBaseSDKPath)\Include\BPProjectTree;$(BIMBaseSDKPath)\Include\P3DCore;$(BIMBaseSDKPath)\Include\Share;$(BIMBaseSDKPath)\Include\Share\BcgFrame;$(BIMBaseSDKPath)\Include\ParametricDesign;$(BIMBaseSDKPath)\Include\ParametricDesign\ParametricDesignTool;$(BIMBaseSDKPath)\Include\ParametricDesign\ParametricDesignModel;$(ProjectDir)\rapidjson\include;$(BIMBaseSDKPath)\Include\BPDrawing;$(BIMBaseSDKPath)\Include\BPUIFrameWork;$(BIMBaseSDKPath)\Include\TBDP;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpFoundation;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpAlgorithm;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpCommon;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpSchemaDefinition;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpSheet;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpStableModule;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpMText;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpAlign;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpOnBIMBase;$(BIMBaseSDKPath)\Include\TBDP\Core\TbdpAnnotation;$(BIMBaseSDKPath)\Include\Component\Terrain;$(ProjectDir)xlsx\include;$(ProjectDir)xlsx\include\xlsxwriter;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <ModuleDefinitionFile>.\RebarSystem.def</ModuleDefinitionFile>
+      <AdditionalLibraryDirectories>$(BIMBaseSDKPath)\Lib\Release;$(BIMBaseSDKPath)\Lib\Release\Share;$(BIMBaseSDKPath)\Lib\Release\Share\BcgFrame;$(BIMBaseSDKPath)\Lib\Release\P3DCore;$(BIMBaseSDKPath)\Lib\Release\ParametricDesign;$(BIMBaseSDKPath)\Lib\Release\TBDP;$(BIMBaseSDKPath)\Lib\Release\TBDP\Core;$(ProjectDir)xlsx\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>JsonCpp.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ArrayDlg.cpp" />
+    <ClCompile Include="AutomaticDumberDialog.cpp" />
+    <ClCompile Include="CreateReinFaceDlg.cpp" />
+    <ClCompile Include="CTpdpRebar.cpp" />
+    <ClCompile Include="CuttingOutDlg.cpp" />
+    <ClCompile Include="DisplaySettingDlg.cpp" />
+    <ClCompile Include="dllmain.cpp">
+      <CompileAsManaged Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">false</CompileAsManaged>
+      <CompileAsManaged Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</CompileAsManaged>
+      <CompileAsManaged Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">false</CompileAsManaged>
+      <CompileAsManaged Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</CompileAsManaged>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+      </PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+      </PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+      </PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+      </PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="CreatereinBodyDlg.cpp" />
+    <ClCompile Include="EntityChangeEvent.cpp" />
+    <ClCompile Include="GenericFaceLayoutRebarDlg.cpp" />
+    <ClCompile Include="HoopReinEditTool.cpp" />
+    <ClCompile Include="PointReinEditTool.cpp" />
+    <ClCompile Include="RebarColorTableDialog.cpp" />
+    <ClCompile Include="RebarDetailsDialog.cpp" />
+    <ClCompile Include="RebarGroupEncryptionDlg.cpp" />
+    <ClCompile Include="RebarGroupEndDisplayDialog.cpp" />
+    <ClCompile Include="SeekRebarDialog.cpp" />
+    <ClCompile Include="TbdpHoopRebar.cpp" />
+    <ClCompile Include="HoopReinProperty.cpp" />
+    <ClCompile Include="NewNumberingFormat.cpp" />
+    <ClCompile Include="OperationSettingDlg.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="PointReinProperty.cpp" />
+    <ClCompile Include="PreferredOptionDlg.cpp" />
+    <ClCompile Include="ProjectEvent.cpp" />
+    <ClCompile Include="PublicRenameDialog.cpp" />
+    <ClCompile Include="TbdpLineRebar.cpp" />
+    <ClCompile Include="RebarAdditionalTool.cpp" />
+    <ClCompile Include="RebarEditTool.cpp" />
+    <ClCompile Include="RebarGroupManager.cpp" />
+    <ClCompile Include="RebarProperty.cpp" />
+    <ClCompile Include="RebarSystem.cpp" />
+    <ClCompile Include="RebarSystemExport.cpp" />
+    <ClCompile Include="ReinBodyTreeDlg.cpp" />
+    <ClCompile Include="ReinDataFun.cpp" />
+    <ClCompile Include="ReinforcementBody.cpp" />
+    <ClCompile Include="ReinforcementFace.cpp" />
+    <ClCompile Include="ReinForcementSetAll.cpp" />
+    <ClCompile Include="ReinForcementSetComBody.cpp" />
+    <ClCompile Include="ReinGroup.cpp" />
+    <ClCompile Include="ReinGroupPropertyDlg.cpp" />
+    <ClCompile Include="ReinRorcementSetDialog.cpp" />
+    <ClCompile Include="SteelBarNumberRulesDialog.cpp" />
+    <ClCompile Include="TbdpPointRebar.cpp" />
+    <ClCompile Include="TbdpRebar.cpp" />
+    <ClCompile Include="ThumbnailCurveEditor.cpp" />
+    <ClCompile Include="ThumbnailEditorDlg.cpp" />
+    <ClCompile Include="ThumbnailLayoutTool.cpp" />
+    <ClCompile Include="ThumbnailListCtrl.cpp" />
+    <ClCompile Include="ThumbnailManager.cpp" />
+    <ClCompile Include="ThumbnailRebarProps.cpp" />
+    <ClCompile Include="ThumbnailTreeCtrl.cpp" />
+    <ClCompile Include="ThumbnailView.cpp" />
+    <ClCompile Include="ToDwg\CustomClip.cpp" />
+    <ClCompile Include="ToDwg\DomainChangeEventToDWG.cpp" />
+    <ClCompile Include="ToDwg\ExportDwg.cpp" />
+    <ClCompile Include="ToDwg\GenericInputDialog.cpp" />
+    <ClCompile Include="ToDwg\ModelUnit.cpp" />
+    <ClCompile Include="ToDwg\ProjectEventToDwg.cpp" />
+    <ClCompile Include="ToDwg\ProjectTreeToDWG.cpp" />
+    <ClCompile Include="ToDwg\RebarDim.cpp" />
+    <ClCompile Include="ToDwg\RebarToDWG.cpp" />
+    <ClCompile Include="ToDwg\TableUnit.cpp" />
+    <ClCompile Include="ToDwg\ToAnyView.cpp" />
+    <ClCompile Include="ToDwg\TodwgFun.cpp" />
+    <ClCompile Include="ToDwg\ToDwgTest.cpp" />
+    <ClCompile Include="ToDwg\ToSixView.cpp" />
+    <ClCompile Include="ToDwg\ToThreeView.cpp" />
+    <ClCompile Include="ToolCreateReinFace.cpp" />
+    <ClCompile Include="ToolCreateReinFaceBy3pt.cpp" />
+    <ClCompile Include="ToolLayoutHoopRebar.cpp" />
+    <ClCompile Include="ToolLayoutPointRebar.cpp" />
+    <ClCompile Include="ToolLayoutRebar.cpp" />
+    <ClCompile Include="TreeCtrlEx.cpp" />
+    <ClCompile Include="TreeSet.cpp" />
+    <ClCompile Include="RButtonClickEvent.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RebarSystem.def" />
+    <None Include="res\RebarSystem.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ArrayDlg.h" />
+    <ClInclude Include="AutomaticDumberDialog.h" />
+    <ClInclude Include="CTpdpRebar.h" />
+    <ClInclude Include="CuttingOutDlg.h" />
+    <ClInclude Include="Data.h" />
+    <ClInclude Include="DisplaySettingDlg.h" />
+    <ClInclude Include="E:\VS2019\VC\Tools\MSVC\14.29.30133\atlmfc\include\afx.h" />
+    <ClInclude Include="GenericFaceLayoutRebarDlg.h" />
+    <ClInclude Include="HoopReinEditTool.h" />
+    <ClInclude Include="PointReinEditTool.h" />
+    <ClInclude Include="RebarColorTableDialog.h" />
+    <ClInclude Include="RebarDetailsDialog.h" />
+    <ClInclude Include="RebarGroupEncryptionDlg.h" />
+    <ClInclude Include="RebarGroupEndDisplayDialog.h" />
+    <ClInclude Include="SeekRebarDialog.h" />
+    <ClInclude Include="TbdpHoopRebar.h" />
+    <ClInclude Include="HoopReinProperty.h" />
+    <ClInclude Include="NewNumberingFormat.h" />
+    <ClInclude Include="OperationSettingDlg.h" />
+    <ClInclude Include="PointReinProperty.h" />
+    <ClInclude Include="PreferredOptionDlg.h" />
+    <ClInclude Include="PublicFunction.h" />
+    <ClInclude Include="PublicRenameDialog.h" />
+    <ClInclude Include="RebarAdditionalTool.h" />
+    <ClInclude Include="RebarGroupManager.h" />
+    <ClInclude Include="RebarSystemExport.h" />
+    <ClInclude Include="CreateReinFaceDlg.h" />
+    <ClInclude Include="EntityChangeEvent.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="CreatereinBodyDlg.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="ProjectEvent.h" />
+    <ClInclude Include="TbdpLineRebar.h" />
+    <ClInclude Include="RebarDef.h" />
+    <ClInclude Include="RebarEditTool.h" />
+    <ClInclude Include="RebarProperty.h" />
+    <ClInclude Include="ReinBodyTreeDlg.h" />
+    <ClInclude Include="ReinDataFun.h" />
+    <ClInclude Include="ReinforcementBody.h" />
+    <ClInclude Include="ReinforcementFace.h" />
+    <ClInclude Include="ReinForcementSetAll.h" />
+    <ClInclude Include="ReinForcementSetComBody.h" />
+    <ClInclude Include="ReinGroup.h" />
+    <ClInclude Include="ReinGroupPropertyDlg.h" />
+    <ClInclude Include="ReinRorcementSetDialog.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SteelBarNumberRulesDialog.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TbdpPointRebar.h" />
+    <ClInclude Include="TbdpRebar.h" />
+    <ClInclude Include="ThumbnailCurveEditor.h" />
+    <ClInclude Include="ThumbnailEditorDlg.h" />
+    <ClInclude Include="ThumbnailListCtrl.h" />
+    <ClInclude Include="ThumbnailManager.h" />
+    <ClInclude Include="ThumbnailRebarProps.h" />
+    <ClInclude Include="ThumbnailView.h" />
+    <ClInclude Include="ToDwg\AutoReflection.h" />
+    <ClInclude Include="ToDwg\CustomClip.h" />
+    <ClInclude Include="ToDwg\DomainChangeEventToDWG.h" />
+    <ClInclude Include="ToDwg\ExportDwg.h" />
+    <ClInclude Include="ToDwg\GenericInputDialog.h" />
+    <ClInclude Include="ToDwg\JsonUnit.h" />
+    <ClInclude Include="ToDwg\ModelUnit.h" />
+    <ClInclude Include="ToDwg\ProjectEventToDwg.h" />
+    <ClInclude Include="ToDwg\ProjectTreeToDWG.h" />
+    <ClInclude Include="ToDwg\RebarDim.h" />
+    <ClInclude Include="ToDwg\RebarToDWG.h" />
+    <ClInclude Include="ToDwg\TableUnit.h" />
+    <ClInclude Include="ToDwg\ToAnyView.h" />
+    <ClInclude Include="ToDwg\TodwgFun.h" />
+    <ClInclude Include="ToDwg\ToDwgTest.h" />
+    <ClInclude Include="ToDwg\ToSixView.h" />
+    <ClInclude Include="ToDwg\ToThreeView.h" />
+    <ClInclude Include="ToolCreateReinFace.h" />
+    <ClInclude Include="ToolCreateReinFaceBy3pt.h" />
+    <ClInclude Include="ToolLayoutHoopRebar.h" />
+    <ClInclude Include="ToolLayoutPointRebar.h" />
+    <ClInclude Include="ToolLayoutRebar.h" />
+    <ClInclude Include="TreeCtrlEx.h" />
+    <ClInclude Include="TreeSet.h" />
+    <ClInclude Include="XLogger.h" />
+    <ClInclude Include="RButtonClickEvent.h" />
+    <ClInclude Include="XThumbnailDefine.h" />
+    <ClInclude Include="XThumbnailDrawApi.h" />
+    <ClInclude Include="ThumbnailTreeCtrl.h" />
+    <ClInclude Include="ThumbnailLayoutTool.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="RebarSystem.rc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

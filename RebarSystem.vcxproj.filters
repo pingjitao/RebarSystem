@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="钢筋组">
+      <UniqueIdentifier>{032dcfd7-4023-4257-ad9e-03a3a534d9ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="配筋体">
+      <UniqueIdentifier>{3aa0aeab-0720-4da1-a277-c3fa2755475c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="配筋面">
+      <UniqueIdentifier>{9b7baa5b-392c-4226-bca2-8c3ca0070e9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="事件">
+      <UniqueIdentifier>{1a6cf4df-f962-4698-86af-24bf757094be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="箍筋">
+      <UniqueIdentifier>{78c26928-eb40-4e80-b070-f963d6b47ffd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="直筋">
+      <UniqueIdentifier>{73fe9860-c47d-4f0e-833d-59cc20e76340}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="点筋">
+      <UniqueIdentifier>{459d16ba-0843-4386-bbc5-1df2786f5620}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="配筋设置">
+      <UniqueIdentifier>{46b3d64c-dce7-4033-ad45-c3ec66addb76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="优选项">
+      <UniqueIdentifier>{fa735ebb-f5c5-4a4c-b375-aaabec1e5746}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="C#SDK">
+      <UniqueIdentifier>{8a2b5857-0cd5-4324-906f-dd7633d9dfc0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="钢筋编号规则">
+      <UniqueIdentifier>{9fc2ebe7-3970-4a97-9f00-7c4e78e5e4ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="出图">
+      <UniqueIdentifier>{5df39fae-0bcb-4ac2-87c4-e05e9786b240}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="通用配筋">
+      <UniqueIdentifier>{91f0b084-fe51-4d56-9654-eb91d610bb14}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="钢筋分色显示">
+      <UniqueIdentifier>{8e5743e1-81cf-455b-8b84-b4a181f12579}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="RebarSystem.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="TbdpLineRebar.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinforcementBody.cpp">
+      <Filter>配筋体</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinforcementFace.cpp">
+      <Filter>配筋面</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolCreateReinFace.cpp">
+      <Filter>配筋面</Filter>
+    </ClCompile>
+    <ClCompile Include="CreatereinBodyDlg.cpp">
+      <Filter>配筋体</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinBodyTreeDlg.cpp">
+      <Filter>配筋体</Filter>
+    </ClCompile>
+    <ClCompile Include="CreateReinFaceDlg.cpp">
+      <Filter>配筋面</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinDataFun.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="EntityChangeEvent.cpp">
+      <Filter>事件</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolLayoutRebar.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarProperty.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarEditTool.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolCreateReinFaceBy3pt.cpp">
+      <Filter>配筋面</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectEvent.cpp">
+      <Filter>事件</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinGroup.cpp">
+      <Filter>钢筋组</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinGroupPropertyDlg.cpp">
+      <Filter>钢筋组</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarSystemExport.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="TbdpHoopRebar.cpp">
+      <Filter>箍筋</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolLayoutHoopRebar.cpp">
+      <Filter>箍筋</Filter>
+    </ClCompile>
+    <ClCompile Include="HoopReinProperty.cpp">
+      <Filter>箍筋</Filter>
+    </ClCompile>
+    <ClCompile Include="TbdpPointRebar.cpp">
+      <Filter>点筋</Filter>
+    </ClCompile>
+    <ClCompile Include="ToolLayoutPointRebar.cpp">
+      <Filter>点筋</Filter>
+    </ClCompile>
+    <ClCompile Include="ArrayDlg.cpp">
+      <Filter>点筋</Filter>
+    </ClCompile>
+    <ClCompile Include="PointReinProperty.cpp">
+      <Filter>点筋</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinRorcementSetDialog.cpp">
+      <Filter>配筋设置</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinForcementSetComBody.cpp">
+      <Filter>配筋设置</Filter>
+    </ClCompile>
+    <ClCompile Include="ReinForcementSetAll.cpp">
+      <Filter>配筋设置</Filter>
+    </ClCompile>
+    <ClCompile Include="TreeCtrlEx.cpp">
+      <Filter>钢筋组</Filter>
+    </ClCompile>
+    <ClCompile Include="CTpdpRebar.cpp">
+      <Filter>C#SDK</Filter>
+    </ClCompile>
+    <ClCompile Include="DisplaySettingDlg.cpp">
+      <Filter>优选项</Filter>
+    </ClCompile>
+    <ClCompile Include="OperationSettingDlg.cpp">
+      <Filter>优选项</Filter>
+    </ClCompile>
+    <ClCompile Include="PreferredOptionDlg.cpp">
+      <Filter>优选项</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarAdditionalTool.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="CuttingOutDlg.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="PublicRenameDialog.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="NewNumberingFormat.cpp">
+      <Filter>钢筋编号规则</Filter>
+    </ClCompile>
+    <ClCompile Include="AutomaticDumberDialog.cpp">
+      <Filter>钢筋编号规则</Filter>
+    </ClCompile>
+    <ClCompile Include="SteelBarNumberRulesDialog.cpp">
+      <Filter>钢筋编号规则</Filter>
+    </ClCompile>
+    <ClCompile Include="TbdpRebar.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarGroupManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="TreeSet.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RButtonClickEvent.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\DomainChangeEventToDWG.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ExportDwg.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\GenericInputDialog.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ModelUnit.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ProjectEventToDwg.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ProjectTreeToDWG.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\RebarDim.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\RebarToDWG.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\TableUnit.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ToAnyView.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\TodwgFun.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ToDwgTest.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ToSixView.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\ToThreeView.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarGroupEncryptionDlg.cpp">
+      <Filter>直筋</Filter>
+    </ClCompile>
+    <ClCompile Include="HoopReinEditTool.cpp">
+      <Filter>箍筋</Filter>
+    </ClCompile>
+    <ClCompile Include="PointReinEditTool.cpp">
+      <Filter>点筋</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarDetailsDialog.cpp">
+      <Filter>钢筋编号规则</Filter>
+    </ClCompile>
+    <ClCompile Include="GenericFaceLayoutRebarDlg.cpp">
+      <Filter>通用配筋</Filter>
+    </ClCompile>
+    <ClCompile Include="SeekRebarDialog.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailListCtrl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailView.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarColorTableDialog.cpp">
+      <Filter>钢筋分色显示</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailCurveEditor.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailEditorDlg.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailManager.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailTreeCtrl.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ToDwg\CustomClip.cpp">
+      <Filter>出图</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailLayoutTool.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="ThumbnailRebarProps.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="RebarGroupEndDisplayDialog.cpp">
+      <Filter>钢筋分色显示</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="RebarSystem.def">
+      <Filter>源文件</Filter>
+    </None>
+    <None Include="res\RebarSystem.rc2">
+      <Filter>资源文件</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TbdpLineRebar.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarDef.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinforcementBody.h">
+      <Filter>配筋体</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinforcementFace.h">
+      <Filter>配筋面</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolCreateReinFace.h">
+      <Filter>配筋面</Filter>
+    </ClInclude>
+    <ClInclude Include="CreatereinBodyDlg.h">
+      <Filter>配筋体</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinBodyTreeDlg.h">
+      <Filter>配筋体</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinDataFun.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="CreateReinFaceDlg.h">
+      <Filter>配筋面</Filter>
+    </ClInclude>
+    <ClInclude Include="EntityChangeEvent.h">
+      <Filter>事件</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolLayoutRebar.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarProperty.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarEditTool.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolCreateReinFaceBy3pt.h">
+      <Filter>配筋面</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectEvent.h">
+      <Filter>事件</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinGroup.h">
+      <Filter>钢筋组</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinGroupPropertyDlg.h">
+      <Filter>钢筋组</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarSystemExport.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TbdpHoopRebar.h">
+      <Filter>箍筋</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolLayoutHoopRebar.h">
+      <Filter>箍筋</Filter>
+    </ClInclude>
+    <ClInclude Include="HoopReinProperty.h">
+      <Filter>箍筋</Filter>
+    </ClInclude>
+    <ClInclude Include="TbdpPointRebar.h">
+      <Filter>点筋</Filter>
+    </ClInclude>
+    <ClInclude Include="ToolLayoutPointRebar.h">
+      <Filter>点筋</Filter>
+    </ClInclude>
+    <ClInclude Include="ArrayDlg.h">
+      <Filter>点筋</Filter>
+    </ClInclude>
+    <ClInclude Include="PointReinProperty.h">
+      <Filter>点筋</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinRorcementSetDialog.h">
+      <Filter>配筋设置</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinForcementSetComBody.h">
+      <Filter>配筋设置</Filter>
+    </ClInclude>
+    <ClInclude Include="ReinForcementSetAll.h">
+      <Filter>配筋设置</Filter>
+    </ClInclude>
+    <ClInclude Include="Data.h">
+      <Filter>配筋设置</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeCtrlEx.h">
+      <Filter>钢筋组</Filter>
+    </ClInclude>
+    <ClInclude Include="CTpdpRebar.h">
+      <Filter>C#SDK</Filter>
+    </ClInclude>
+    <ClInclude Include="DisplaySettingDlg.h">
+      <Filter>优选项</Filter>
+    </ClInclude>
+    <ClInclude Include="OperationSettingDlg.h">
+      <Filter>优选项</Filter>
+    </ClInclude>
+    <ClInclude Include="PreferredOptionDlg.h">
+      <Filter>优选项</Filter>
+    </ClInclude>
+    <ClInclude Include="PublicFunction.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarAdditionalTool.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="CuttingOutDlg.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="PublicRenameDialog.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="AutomaticDumberDialog.h">
+      <Filter>钢筋编号规则</Filter>
+    </ClInclude>
+    <ClInclude Include="NewNumberingFormat.h">
+      <Filter>钢筋编号规则</Filter>
+    </ClInclude>
+    <ClInclude Include="SteelBarNumberRulesDialog.h">
+      <Filter>钢筋编号规则</Filter>
+    </ClInclude>
+    <ClInclude Include="TbdpRebar.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarGroupManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeSet.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="XLogger.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RButtonClickEvent.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\DomainChangeEventToDWG.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ExportDwg.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\GenericInputDialog.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ModelUnit.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ProjectEventToDwg.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ProjectTreeToDWG.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\RebarDim.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\RebarToDWG.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\TableUnit.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ToAnyView.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\TodwgFun.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ToDwgTest.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ToSixView.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\ToThreeView.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarGroupEncryptionDlg.h">
+      <Filter>直筋</Filter>
+    </ClInclude>
+    <ClInclude Include="HoopReinEditTool.h">
+      <Filter>箍筋</Filter>
+    </ClInclude>
+    <ClInclude Include="PointReinEditTool.h">
+      <Filter>点筋</Filter>
+    </ClInclude>
+    <ClInclude Include="E:\VS2019\VC\Tools\MSVC\14.29.30133\atlmfc\include\afx.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\JsonUnit.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarDetailsDialog.h">
+      <Filter>钢筋编号规则</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\AutoReflection.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="GenericFaceLayoutRebarDlg.h">
+      <Filter>通用配筋</Filter>
+    </ClInclude>
+    <ClInclude Include="SeekRebarDialog.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailListCtrl.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailView.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarColorTableDialog.h">
+      <Filter>钢筋分色显示</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailCurveEditor.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailEditorDlg.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailManager.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="XThumbnailDefine.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="XThumbnailDrawApi.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailTreeCtrl.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ToDwg\CustomClip.h">
+      <Filter>出图</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailLayoutTool.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="ThumbnailRebarProps.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="RebarGroupEndDisplayDialog.h">
+      <Filter>钢筋分色显示</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="RebarSystem.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

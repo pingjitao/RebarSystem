@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<BIMBasePlugins>
+    <Plugin>
+        <Name>钢筋系统</Name>
+        <Description>TemEditor</Description>
+        <!-- 入口DLL以及插件其他模块的列表 -->
+        <EntryAssembly>C:\Program Files (x86)\交通BIM基座系统0726\交通BIM设计基座系统\PLATFORM\RebarSystem.dll</EntryAssembly>
+       <!--插件模块的列表所在的路径 -->
+         <AssemblyPathList>
+	<AssemblyPath>$(APPPath)/TBDP</AssemblyPath>
+	<AssemblyPath>$(APPPath)/TBDP/Core</AssemblyPath>
+	<AssemblyPath>$(APPPath)/TBDP/Road</AssemblyPath>
+	<AssemblyPath>$(APPPath)/PLATFORM</AssemblyPath>
+        </AssemblyPathList>
+        <SchemaPath>C:\Program Files (x86)\交通BIM基座系统0726\交通BIM设计基座系统\PKPMSchemas\</SchemaPath>
+        <!-- SchemaVersion的版本 -->
+        <SchemaVersion>1.0</SchemaVersion>
+        <MajorConfig>MajorConfig_ZJRoad.xml</MajorConfig>
+        <!-- ribbon的DLL-->
+        <Ribbon></Ribbon>
+        <!-- 插件作用的专业，多个使用","隔开 <ActionChDomainKeys>电气,BIMBase</ActionChDomainKeys>-->
+        <ActionChDomainKeys>基座系统,道路设计</ActionChDomainKeys>
+        <!-- 插件研发基于BIMBase的版本 -->
+        <PluginSDKVersion>1.2.0</PluginSDKVersion>
+        <PluginVersion>1.0.0</PluginVersion>
+        <PluginId>19dc23a4-4dc0-2b43-de8a-3bb1293c905a</PluginId>
+        <VendorId>ATD</VendorId>
+        <LoadStatus>true</LoadStatus>
+    </Plugin>
+</BIMBasePlugins>
